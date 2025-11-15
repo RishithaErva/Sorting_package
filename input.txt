@@ -1,0 +1,8 @@
+{
+  "test_cases": [
+    {"algorithm": "bubble", "order": "ascending", "data": [64, 34, 25, 12, 22, 11, 90]},
+    {"algorithm": "selection", "order": "descending", "data": [5, 2, 8, 1, 9, 3, 7]},
+    {"algorithm": "quick", "order": "ascending", "data": [3, 7, 8, 5, 2, 1, 9, 5, 4]},
+    {"algorithm": "merge", "order": "ascending", "data": [-5, 10, 0, -3, 8, 5, -1, 11]}
+  ]
+}
