@@ -1,0 +1,31 @@
+************* Module src.quick_sort
+src/quick_sort.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/quick_sort.py:4:0: C0115: Missing class docstring (missing-class-docstring)
+src/quick_sort.py:4:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+************* Module src.merge_sort
+src/merge_sort.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/merge_sort.py:4:0: C0115: Missing class docstring (missing-class-docstring)
+src/merge_sort.py:14:12: C0103: Variable name "L" doesn't conform to snake_case naming style (invalid-name)
+src/merge_sort.py:15:12: C0103: Variable name "R" doesn't conform to snake_case naming style (invalid-name)
+src/merge_sort.py:4:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+************* Module src.selection_sort
+src/selection_sort.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/selection_sort.py:4:0: C0115: Missing class docstring (missing-class-docstring)
+src/selection_sort.py:4:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+************* Module src.sorting_base
+src/sorting_base.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/sorting_base.py:10:8: W0107: Unnecessary pass statement (unnecessary-pass)
+src/sorting_base.py:4:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+************* Module src.sort_manager
+src/sort_manager.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/sort_manager.py:7:0: C0115: Missing class docstring (missing-class-docstring)
+src/sort_manager.py:16:4: C0116: Missing function or method docstring (missing-function-docstring)
+src/sort_manager.py:7:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+************* Module src.bubble_sort
+src/bubble_sort.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/bubble_sort.py:4:0: C0115: Missing class docstring (missing-class-docstring)
+src/bubble_sort.py:4:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+
+------------------------------------------------------------------
+Your code has been rated at 7.92/10 (previous run: 7.92/10, +0.00)
+
